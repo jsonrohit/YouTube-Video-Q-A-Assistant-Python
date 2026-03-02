@@ -1,0 +1,2 @@
+LangChain is a framework for building applications powered by large language models.
+It helps with chaining prompts, managing memory, and connecting to external data sources.
